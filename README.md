@@ -73,5 +73,3 @@ I turn messy real-world data into models people can act on. My background runs f
 ## 📫 Get in touch
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tilakheble@gmail.com)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=TilakHeble&show_icons=true&hide_border=true)
